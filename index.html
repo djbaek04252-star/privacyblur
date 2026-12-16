@@ -90,6 +90,8 @@
   .section-head p{margin-top:12px}
 
   .cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .cards.two{grid-template-columns:repeat(2,1fr)}
+  @media (max-width:720px){.cards.two{grid-template-columns:1fr}}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
   .card h3{margin-bottom:8px}
   .card p{color:var(--muted);font-size:14.5px}
@@ -103,12 +105,13 @@
   .step kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;background:rgba(148,163,184,.16);
     border:1px solid var(--line);border-radius:5px;padding:1px 6px;color:#e2e8f0}
 
-  .gallery{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .gallery{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(430px,1fr))}
+  .gallery figure:last-child:nth-child(odd){grid-column:1 / -1}
   .gallery figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0f172a}
   .gallery figcaption{padding:12px 14px;font-size:13px;color:var(--muted)}
 
   /* pricing */
-  .price-grid{display:grid;gap:18px;grid-template-columns:minmax(280px,360px) 1fr}
+  .price-grid{display:grid;gap:18px;grid-template-columns:minmax(280px,340px) 1fr;align-items:start}
   @media (max-width:860px){.price-grid{grid-template-columns:1fr}}
   .price-card{background:linear-gradient(180deg,rgba(34,211,238,.10),rgba(17,28,48,.9));border:1px solid rgba(34,211,238,.35);
     border-radius:var(--radius);padding:26px;display:flex;flex-direction:column}
@@ -119,7 +122,7 @@
     background:rgba(34,211,238,.14);position:relative;margin-top:3px}
   .tick::after{content:"";position:absolute;left:5px;top:5px;width:7px;height:4px;border-left:2px solid var(--cyan-t);
     border-bottom:2px solid var(--cyan-t);transform:rotate(-45deg)}
-  .price-card .btn{margin-top:auto}
+  .price-card .btn{margin-top:4px}
   table.cmp{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
   table.cmp th,table.cmp td{padding:13px 14px;text-align:left;border-bottom:1px solid var(--line2);vertical-align:middle}
   table.cmp thead th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);background:rgba(255,255,255,.02)}
@@ -267,7 +270,7 @@
         <p class="eyebrow">Features</p>
         <h2 style="margin-top:12px">Four tools, one pass.</h2>
       </div>
-      <div class="cards">
+      <div class="cards two">
         <div class="card">
           <h3>One-click PII scan</h3>
           <p>Finds and blurs emails, phone numbers (US, international and Korean formats), money amounts, card numbers
