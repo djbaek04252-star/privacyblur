@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PrivacyBlur — Blur PII, stamp a CONFIDENTIAL watermark, export a clean PNG</title>
-<meta name="description" content="PrivacyBlur is a Chrome extension that blurs emails, phone numbers, card numbers, money amounts, IBANs and API keys on any web page, adds a diagonal CONFIDENTIAL watermark and exports a clean PNG. $14.99 once. No subscription. 100% local.">
+<title>PrivacyBlur — Share the screenshot. Not the sensitive details.</title>
+<meta name="description" content="PrivacyBlur detects common sensitive information on web pages. Review, blur, watermark, and export a PNG before sharing. Processed locally in Chrome. $14.99 one-time payment. No subscription.">
 <meta name="theme-color" content="#0f172a">
 <link rel="canonical" href="https://djbaek04252-star.github.io/privacyblur/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="PrivacyBlur — Blur PII, stamp CONFIDENTIAL, export a clean PNG">
-<meta property="og:description" content="Auto-blur emails, phones, cards, IBANs and API keys on any web page, add a confidential watermark and save a local PNG. $14.99 once. No subscription. 100% local.">
+<meta property="og:title" content="PrivacyBlur — Share the screenshot. Not the sensitive details.">
+<meta property="og:description" content="Detect common sensitive information on web pages. Review, blur, watermark, and export before sharing. $14.99 one-time payment. No subscription.">
 <meta property="og:image" content="https://djbaek04252-star.github.io/privacyblur/og.png">
 <meta property="og:url" content="https://djbaek04252-star.github.io/privacyblur/">
 <meta name="twitter:card" content="summary_large_image">
@@ -160,6 +160,8 @@
     .placeholder{border:1px dashed rgba(251,191,36,.5);background:rgba(251,191,36,.06);border-radius:14px;padding:16px 18px;margin-top:18px}
   .placeholder b{color:#fcd34d}
   .placeholder p{color:#cbd5e1;font-size:14px;margin-top:6px}
+  .limit-note{border:1px solid rgba(251,191,36,.35);background:rgba(251,191,36,.07);border-radius:14px;padding:14px 18px;margin-top:22px;font-size:13.5px;color:#cbd5e1}
+  .limit-note strong{color:#fcd34d}
 
   footer{border-top:1px solid var(--line2);padding:34px 0 60px;color:var(--dim);font-size:13.5px}
   .foot-in{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
@@ -205,15 +207,18 @@
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">Chrome extension · 100% local</p>
-        <h1 style="margin-top:14px">Blur PII. Stamp <span>CONFIDENTIAL.</span> Export a clean PNG.</h1>
+        <p class="eyebrow">Chrome extension · Local-first by design</p>
+        <h1 style="margin-top:14px">Share the screenshot. Not the <span>sensitive details.</span></h1>
         <p class="lede" style="margin-top:18px">
-          PrivacyBlur hides emails, phone numbers, card numbers, money amounts, IBANs and API keys on any web page —
-          then adds a diagonal CONFIDENTIAL watermark and saves a clean PNG. Everything runs inside your browser tab.
+          Detect common sensitive information on web pages. Review, blur, watermark, and export before sharing.
+        </p>
+        <p class="lede" style="margin-top:12px;color:var(--muted)">
+          PrivacyBlur scans supported web page text for common patterns such as email addresses, phone numbers, potential
+          payment card numbers and supported API keys, lets you blur anything else by hand, adds a diagonal confidentiality
+          watermark, and exports a clean PNG — processed locally in Chrome.
         </p>
         <div class="price-line">
-          <span class="pill">$14.99 once</span>
-          <span class="pill grey">No subscription</span>
+          <span class="pill">$14.99 one-time payment. No subscription.</span>
           <span class="pill grey">Free plan available</span>
         </div>
         <div class="cta-row">
@@ -221,8 +226,11 @@
           <a class="btn btn-ghost" href="https://baekster17.gumroad.com/l/privacyblur" target="_blank" rel="noopener">Buy Pro — $14.99</a>
         </div>
         <div class="micro">
-          <span>No account</span><span>No server</span><span>No analytics</span><span>Works offline</span>
+          <span>No account</span><span>No server</span><span>No analytics</span><span>Offline license check</span>
         </div>
+        <p class="limit-note" role="note">
+          <strong>Automated detection is not perfect.</strong> Some information may be missed or incorrectly flagged. Images, video frames, canvas text, and unsupported pages require manual review or redaction. Always inspect your exported screenshot before sharing.
+        </p>
       </div>
       <div class="shot">
         <img src="img/01_hero_before_after.png" width="1280" height="800"
@@ -236,28 +244,31 @@
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Why</p>
-        <h2 style="margin-top:12px">A screenshot is a document you cannot take back.</h2>
-        <p class="lede">One support reply, demo recording or bug report can carry a customer's email, a card number and their balance.
-          Hiding it usually means an image editor — or a subscription.</p>
+        <h2 style="margin-top:12px">Check the screenshot before you share it.</h2>
+        <p class="lede">A dashboard, a support reply or a bug report can contain an email address, a card number or an API key
+          you did not mean to share. PrivacyBlur makes it quick to detect, review, blur and mark a browser screenshot before
+          it leaves your hands.</p>
       </div>
       <div class="cards">
         <div class="card">
           <div class="num">1</div>
-          <h3>Redact before you share</h3>
-          <p>Click a value, drag over a chart, or scan the page for PII. The masks sit on top of the page, so the screenshot,
-            the screen share and the recording all show the hidden version.</p>
+          <h3>Detect and review</h3>
+          <p>Scan supported web page text for common sensitive patterns — email addresses, phone numbers, potential payment
+            card numbers (Luhn-checked), supported API keys and other supported financial identifiers — and toggle the
+            categories you want to blur.</p>
         </div>
         <div class="card">
           <div class="num">2</div>
-          <h3>Say what the image is</h3>
-          <p>A diagonal CONFIDENTIAL / FOR REVIEW ONLY / @handle watermark repeats across the whole page, so a leaked copy
-            still says what it was and where it came from.</p>
+          <h3>Blur, watermark, export</h3>
+          <p>Click a value or drag over a chart or image to hide it. Add a diagonal confidentiality watermark, then export a
+            clean PNG. Masks sit on top of the page, so blur first and then share that tab: the hidden version is what shows.
+            It does not automatically cover other tabs or intervene in a live call.</p>
         </div>
         <div class="card">
           <div class="num">3</div>
           <h3>Pay once, not monthly</h3>
-          <p>Comparable blur and redact extensions charge $49–$67 once or $4.99–$9 a month. PrivacyBlur Pro is $14.99,
-            paid once, with no account and no cloud.</p>
+          <p>One payment. No recurring subscription. Just $14.99. Pro unlocks automatic scanning, custom diagonal watermarks
+            and 2× full-page PNG export, with no account.</p>
         </div>
       </div>
     </div>
@@ -268,31 +279,38 @@
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Features</p>
-        <h2 style="margin-top:12px">Four tools, one pass.</h2>
+        <h2 style="margin-top:12px">Detect. Review. Blur. Export.</h2>
+        <p class="lede">PrivacyBlur helps you prepare browser screenshots by detecting supported patterns and giving you simple
+          tools to redact and mark the result before sharing.</p>
       </div>
       <div class="cards two">
         <div class="card">
-          <h3>One-click PII scan</h3>
-          <p>Finds and blurs emails, phone numbers (US, international and Korean formats), money amounts, card numbers
-            (Luhn-checked, so dates and order numbers stay readable), bank accounts and IBANs, and API keys
-            (Stripe, GitHub, AWS, Google, Slack, JWTs). Runs locally, only when you press Scan.</p>
+          <h3>Automatic PII scan (Pro)</h3>
+          <p>Scans supported web page text for email addresses, phone numbers (US, international and Korean formats), money
+            amounts, potential payment card numbers (Luhn-checked, so dates and order numbers stay readable), bank accounts
+            and IBANs, and supported API key formats (Stripe, GitHub, AWS, Google, Slack, JWTs). Category chips let you
+            review and toggle what gets blurred. Runs locally in Chrome, only when you press Scan.</p>
         </div>
         <div class="card">
           <h3>Click or drag to hide anything</h3>
           <p>Click any element to blur it — Alt+Click picks its parent. Drag a box over a chart, photo, canvas or video,
-            where text cannot be detected. Switch between soft blur and a solid block, then undo one step at a time.</p>
+            where text cannot be detected automatically. Switch between soft blur and a solid block, then undo one step at a time.</p>
         </div>
         <div class="card">
-          <h3>Diagonal watermark</h3>
-          <p>CONFIDENTIAL, FOR REVIEW ONLY, DRAFT — NOT FINAL, @yourhandle or your own text, with adjustable opacity.
-            It repeats across the entire page, including below the fold.</p>
+          <h3>Custom diagonal watermark (Pro)</h3>
+          <p>A diagonal confidentiality watermark repeating across the whole page, including below the fold. Use CONFIDENTIAL,
+            FOR REVIEW ONLY, DRAFT — NOT FINAL, @yourhandle, or your own custom label, with adjustable opacity.</p>
         </div>
         <div class="card">
-          <h3>100% local PNG export</h3>
-          <p>Download the visible screen as PNG, or a 2× full-page PNG on Pro. The file is written straight to your
-            Downloads folder — nothing is uploaded, and Pro exports carry no tag.</p>
+          <h3>Local PNG export</h3>
+          <p>Download the visible screen as PNG, or a 2× full-page PNG on Pro. The file is written straight to your Downloads
+            folder. Page content and screenshots are processed locally in Chrome and are not sent to our servers; Pro exports
+            carry no tag.</p>
         </div>
       </div>
+      <p class="limit-note" role="note">
+        <strong>Automated detection is not perfect.</strong> Some information may be missed or incorrectly flagged. Images, video frames, canvas text, and unsupported pages require manual review or redaction. Always inspect your exported screenshot before sharing.
+      </p>
 
       <div class="gallery" style="margin-top:26px">
         <figure>
@@ -319,23 +337,24 @@
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">How it works</p>
-        <h2 style="margin-top:12px">Three steps, about ten seconds.</h2>
+        <h2 style="margin-top:12px">Three steps.</h2>
       </div>
       <div class="steps">
         <div class="step">
-          <b>1. Open any normal page</b>
+          <b>1. Open a supported web page</b>
           <span>Install PrivacyBlur and click its icon → <em>Open on-page toolbar</em>. (Chrome blocks extensions on
-            <code>chrome://</code> pages and the Chrome Web Store itself.)</span>
+            <code>chrome://</code> pages, the Chrome Web Store itself and built-in PDF viewers.)</span>
         </div>
         <div class="step">
-          <b>2. Hide what should not be shared</b>
-          <span>Press <kbd>Scan page &amp; blur PII</kbd>, or use Click blur and Drag area. Add a watermark if the image
-            should be marked CONFIDENTIAL.</span>
+          <b>2. Review, blur and watermark</b>
+          <span>Press <kbd>Scan page &amp; blur PII</kbd> (Pro), or use Click blur and Drag area to hide anything else.
+            Add a diagonal confidentiality watermark if the image should be marked.</span>
         </div>
         <div class="step">
-          <b>3. Export the PNG</b>
-          <span>One click writes the image to your Downloads folder with the masks and watermark baked in.
-            <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> reopens the toolbar on any page.</span>
+          <b>3. Export and check the PNG</b>
+          <span>One click writes the image to your Downloads folder with the masks and watermark baked in. Inspect the
+            exported screenshot before sharing. <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> reopens the toolbar on any
+            supported page.</span>
         </div>
       </div>
     </div>
@@ -346,8 +365,9 @@
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Pricing</p>
-        <h2 style="margin-top:12px">$14.99 once. Not a subscription.</h2>
-        <p class="lede">The free plan keeps working. Pro unlocks everything with a single payment.</p>
+        <h2 style="margin-top:12px">$14.99 one-time payment. No subscription.</h2>
+        <p class="lede">The free plan keeps working. Pro unlocks automatic scanning, custom watermarks and 2× export with a
+          single payment.</p>
       </div>
 
       <div class="price-grid">
@@ -357,8 +377,8 @@
           <p class="muted small" style="margin-top:8px">one-time · lifetime license</p>
           <ul>
             <li><span class="tick"></span>Unlimited manual blurs</li>
-            <li><span class="tick"></span>One-click PII auto-detect</li>
-            <li><span class="tick"></span>CONFIDENTIAL / custom watermark</li>
+            <li><span class="tick"></span>Automatic PII scan on supported pages</li>
+            <li><span class="tick"></span>Custom diagonal confidentiality watermark</li>
             <li><span class="tick"></span>Clean PNG export, no tag</li>
             <li><span class="tick"></span>2× full-page PNG</li>
             <li><span class="tick"></span>Offline license check, no account</li>
@@ -368,40 +388,22 @@
         </div>
 
         <div>
-          <div class="table-scroll">
-            <table class="cmp">
-              <caption class="sr-only" style="position:absolute;left:-9999px">Price and feature comparison with other Chrome extensions</caption>
-              <thead>
-                <tr><th>Tool</th><th>Price</th><th>PII scan</th><th>Watermark</th><th>PNG export</th></tr>
-              </thead>
-              <tbody>
-                <tr class="us"><td>PrivacyBlur</td><td>$14.99 once</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-                <tr><td>DataBlur</td><td>$49 once or $4.99/mo</td><td class="yes">Pro</td><td class="no">—</td><td class="no">—</td></tr>
-                <tr><td>Blur It</td><td>$49.99 once or $9/mo</td><td class="yes">Yes</td><td class="no">—</td><td class="no">—</td></tr>
-                <tr><td>ScreenShield</td><td>$49 once or $4.99/mo</td><td class="yes">Pro</td><td class="no">—</td><td class="yes">Pro</td></tr>
-                <tr><td>Safe Screen Share</td><td>$59 once</td><td class="yes">Yes</td><td class="no">—</td><td class="no">—</td></tr>
-                <tr><td>ContextBlur</td><td>$15/yr or $1.50/mo</td><td class="yes">Pro</td><td class="no">—</td><td class="no">—</td></tr>
-                <tr><td>Blurweb</td><td>$67 once (3 browsers)</td><td class="no">—</td><td class="no">—</td><td class="no">—</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="table-note">Prices and features as published on each product's Chrome Web Store listing, checked 2026-12-17.
-            Other products may change their pricing; PrivacyBlur's price is the one shown on this page.</p>
-
-          <h3 style="margin:30px 0 12px">Free vs Pro</h3>
+          <h3 style="margin:0 0 12px">Free vs Pro</h3>
           <div class="free-pro" role="table" aria-label="Free versus Pro features">
             <div class="h" role="columnheader">Feature</div>
             <div class="h" role="columnheader">Free</div>
-            <div class="h pro-col" role="columnheader">Pro · $14.99 once</div>
+            <div class="h pro-col" role="columnheader">Pro · $14.99 one-time</div>
 
-            <div class="lbl">Click blur / Drag area / Blur &amp; Solid</div><div>5 per page</div><div class="pro-col">Unlimited</div>
+            <div class="lbl">Click blur / Drag area / Blur &amp; Solid</div><div>5 manual blurs per page</div><div class="pro-col">Unlimited</div>
             <div class="lbl">Undo and Clear all</div><div>Yes</div><div class="pro-col">Yes</div>
-            <div class="lbl">Auto-detect PII (6 categories)</div><div class="muted">—</div><div class="pro-col">Yes</div>
-            <div class="lbl">Watermark presets, text and opacity</div><div class="muted">—</div><div class="pro-col">Yes</div>
+            <div class="lbl">Automatic PII scan (supported pages, 6 categories)</div><div class="muted">—</div><div class="pro-col">Yes</div>
+            <div class="lbl">Custom diagonal watermark (text and opacity)</div><div class="muted">—</div><div class="pro-col">Yes</div>
             <div class="lbl">Visible-screen PNG</div><div>Yes, with a small tag</div><div class="pro-col">Yes, clean</div>
             <div class="lbl">2× full-page PNG</div><div class="muted">—</div><div class="pro-col">Yes</div>
-            <div class="lbl" style="border-bottom:0">100% local · no account</div><div style="border-bottom:0">Yes</div><div class="pro-col" style="border-bottom:0">Yes</div>
+            <div class="lbl" style="border-bottom:0">Processed locally in Chrome · no account</div><div style="border-bottom:0">Yes</div><div class="pro-col" style="border-bottom:0">Yes</div>
           </div>
+          <p class="table-note">$14.99 one-time payment. No subscription. Pro is a single payment, not a recurring charge.</p>
+          <p class="table-note">Free and Pro both process page content locally in Chrome. No account or server is required.</p>
         </div>
       </div>
     </div>
@@ -412,11 +414,11 @@
     <div class="wrap">
       <div class="privacy-band">
         <p class="eyebrow">Privacy</p>
-        <h2 style="margin-top:12px">No server. No account. Nothing leaves this tab.</h2>
+        <h2 style="margin-top:12px">Local-first by design.</h2>
         <p class="lede" style="margin-top:14px">
-          Page text is read in the tab's memory only when you press <em>Scan page</em>, and it is never transmitted or stored.
-          Screenshots are rendered and saved on your device. The extension makes no network requests, uses no analytics and
-          loads no remote code — the only network activity is Chrome's own download save.
+          Page text is read in the tab's memory only when you press <em>Scan page</em>, and it is not sent to our servers or
+          stored. Screenshots are rendered and saved on your device. PrivacyBlur uses no analytics and loads no remote
+          code. No page content or screenshots are sent to our servers, and the license check is an offline checksum.
         </p>
         <ul class="privacy-list">
           <li><span class="tick"></span>License verification is an offline checksum, with no phone-home.</li>
@@ -446,27 +448,44 @@
 
       <details class="faq">
         <summary>What does Pro add?</summary>
-        <p>Unlimited manual blurs, the one-click PII scan, custom watermarks, clean PNG exports with no tag, and 2× full-page PNG.
-          One payment of $14.99, no subscription. The license key is stored in your browser and checked offline.</p>
+        <p>Unlimited manual blurs, automatic PII scan on supported pages, custom diagonal watermarks, clean PNG exports with
+          no tag, and 2× full-page PNG. One payment of $14.99, no subscription. The license key is stored in your browser
+          and checked offline.</p>
       </details>
 
       <details class="faq">
-        <summary>Does it work on every page?</summary>
+        <summary>Which pages does it work on?</summary>
         <p>It works on normal http and https pages, including pages served from your own machine. Chrome itself blocks extensions
           on <code>chrome://</code> pages, the Chrome Web Store and other extensions' pages, and built-in PDF viewer pages cannot be
-          modified by extensions — download the PDF, or drag a mask over the viewer.</p>
+          modified by extensions — download the PDF, or drag a mask over the viewer. Unsupported pages require manual review or
+          redaction.</p>
+      </details>
+
+      <details class="faq">
+        <summary>Does it protect my screen during a live Zoom or Slack call?</summary>
+        <p>No. PrivacyBlur does not control screen-sharing apps and does not automatically intervene during a live call or
+          recording. It works on the page: blur and watermark the tab first, then share that tab and the blurred version is
+          what others see. Other tabs and apps are not covered.</p>
       </details>
 
       <details class="faq">
         <summary>Can it read text inside images, videos or charts?</summary>
-        <p>No — that text is pixels, not text, so nothing can detect it automatically. Use <em>Drag area</em> to cover the region;
-          the result is the same. Detected text is read locally and only when you press Scan.</p>
+        <p>No — PrivacyBlur scans page text, not pixels. Text inside images, video frames and canvas is not detected
+          automatically; use <em>Drag area</em> to cover the region. Detected text is read locally and only when you press Scan.</p>
+      </details>
+
+      <details class="faq">
+        <summary>How accurate is automatic detection?</summary>
+        <p>Automated detection is not perfect. Some information may be missed or incorrectly flagged. Images, video frames,
+          canvas text, and unsupported pages require manual review or redaction. Always inspect your exported screenshot
+          before sharing.</p>
       </details>
 
       <details class="faq">
         <summary>Where are my screenshots uploaded?</summary>
-        <p>Nowhere. The PNG is created from the rendered tab and written to your Downloads folder by Chrome. There is no server,
-          no account and no analytics. You can confirm this in DevTools: no requests are made during blur, scan or capture.</p>
+        <p>They aren't. The PNG is created from the rendered tab on your device and written to your Downloads folder by Chrome.
+          There is no server or account, and no page content or screenshots are sent to our servers. Processing runs locally
+          in Chrome.</p>
       </details>
 
       <details class="faq">
@@ -483,7 +502,7 @@
       <details class="faq">
         <summary>What is the refund policy?</summary>
         <p>14 days, no questions asked. Email <a href="mailto:djbaek04252@gmail.com">djbaek04252@gmail.com</a> with your order
-          number and the license key is revoked.</p>
+          number and we will revoke the license key.</p>
       </details>
     </div>
   </section>
@@ -493,7 +512,7 @@
     <div class="wrap">
       <div class="cta-band" id="install">
         <h2>Install PrivacyBlur</h2>
-        <p class="lede" style="margin:10px auto 0">Free to install. Pro is a single $14.99 payment whenever you need it.</p>
+        <p class="lede" style="margin:10px auto 0">Free to install. Pro is a single $14.99 one-time payment whenever you need it.</p>
         <div class="cta-row">
           <!-- TODO: replace #install with the live Chrome Web Store listing URL after review -->
           <a class="btn btn-primary" href="#install">Add to Chrome</a>
